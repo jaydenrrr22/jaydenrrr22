@@ -29,7 +29,7 @@ Capstone backend in **FastAPI**, **SQLAlchemy**, and **MySQL** for transaction a
 
 Cut multi-row transaction ingestion time by **70% (3.5×)** by batching rows in memory and committing once with SQLAlchemy `add_all` instead of per-insert commits.
 
-[Live app](https://traceapp.duckdns.org/) · [CapstoneProject](https://github.com/jaydenrrr22/CapstoneProject)
+→ [CapstoneProject](https://github.com/jaydenrrr22/CapstoneProject)
 
 ### Bluenolia — Coffee Discovery App
 
